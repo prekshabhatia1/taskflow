@@ -1,0 +1,49 @@
+{
+  "users": [
+    {
+      "id": "ca3899dd-fdea-4c55-9725-b558deae082b",
+      "name": "Preksha ",
+      "email": "preksha.bhatia62@gmail.com",
+      "password": "$2b$10$gGG30EzuqUr5UAju5V./JOscQIFzgJFWfcpyFq.z3qW0QeAO7M/CK",
+      "role": "admin",
+      "createdAt": "2026-05-03T08:07:52.071Z",
+      "avatar": "https://api.dicebear.com/7.x/initials/svg?seed=Preksha%20"
+    }
+  ],
+  "projects": [
+    {
+      "id": "cb55232c-b63f-4d75-a07d-d8df1556e703",
+      "name": "Figma Flow ",
+      "description": "Recreate some figma files ",
+      "color": "#7c6fff",
+      "createdBy": "ca3899dd-fdea-4c55-9725-b558deae082b",
+      "createdAt": "2026-05-03T08:08:40.760Z",
+      "updatedAt": "2026-05-03T08:08:40.760Z"
+    }
+  ],
+  "projectMembers": [
+    {
+      "id": "ff76b7ce-c0cf-42cf-b92e-1fc14d150cf2",
+      "projectId": "cb55232c-b63f-4d75-a07d-d8df1556e703",
+      "userId": "ca3899dd-fdea-4c55-9725-b558deae082b",
+      "role": "admin",
+      "joinedAt": "2026-05-03T08:08:40.761Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "6e2fd8a7-ff33-4e97-9636-c14190df88b1",
+      "title": "Go through some files ",
+      "description": "",
+      "projectId": "cb55232c-b63f-4d75-a07d-d8df1556e703",
+      "assigneeId": "ca3899dd-fdea-4c55-9725-b558deae082b",
+      "priority": "medium",
+      "status": "todo",
+      "dueDate": "2026-05-07",
+      "createdBy": "ca3899dd-fdea-4c55-9725-b558deae082b",
+      "createdAt": "2026-05-03T08:09:25.723Z",
+      "updatedAt": "2026-05-03T08:09:25.723Z"
+    }
+  ],
+  "comments": []
+}

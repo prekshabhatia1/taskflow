@@ -1,0 +1,62 @@
+.team-list { display: flex; flex-direction: column; }
+
+.team-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+.team-row:last-child { border-bottom: none; }
+.team-row:hover { background: transparent; }
+
+.team-avatar { width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0; }
+
+.team-info { flex: 1; min-width: 0; }
+.team-name-row { display: flex; align-items: center; gap: 8px; margin-bottom: 3px; }
+.team-name { font-size: 15px; font-weight: 600; }
+.team-email { font-size: 13px; color: var(--text-3); }
+
+.you-badge {
+  background: rgba(124,111,255,0.15);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.team-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.role-select {
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 12px;
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+}
+.role-select:focus { outline: none; border-color: var(--accent); }
+
+.role-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.role-card {
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 20px;
+}
+
+.perm-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.perm-list li { font-size: 13px; color: var(--text-2); }
+
+@media (max-width: 640px) {
+  .role-grid { grid-template-columns: 1fr; }
+}
